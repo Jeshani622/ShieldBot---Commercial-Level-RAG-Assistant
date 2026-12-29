@@ -1,0 +1,7 @@
+.env
+ceylon_shield_knowledge_base/
+__pycache__/
+venv/
+*.pyc
+.ipynb_checkpoints/
+chroma_db/
